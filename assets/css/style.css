@@ -1,0 +1,534 @@
+/* ===================================
+      LOCUS DELIVERY V7
+   Developed by Dennis Oralo
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fb;
+    color:#333;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/*==========================
+        HEADER
+===========================*/
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:80px;
+}
+
+.logo h2{
+    color:#ff6b00;
+    font-size:32px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.navbar ul{
+    display:flex;
+    gap:35px;
+}
+
+.navbar a{
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#ff6b00;
+}
+
+.btn{
+    background:#ff6b00;
+    color:white;
+    padding:14px 28px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e85d00;
+}
+
+/*==========================
+          HERO
+===========================*/
+
+.hero{
+    height:100vh;
+    background:url("../images/hero.jpg") center center/cover;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:850px;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.primary-btn{
+    background:#ff6b00;
+    color:white;
+    padding:16px 35px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.primary-btn:hover{
+    background:#e85d00;
+}
+
+.secondary-btn{
+    border:2px solid white;
+    color:white;
+    padding:16px 35px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.secondary-btn:hover{
+    background:white;
+    color:#333;
+}
+
+/*==========================
+        SECTION TITLE
+===========================*/
+
+.section-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-header h2{
+    font-size:42px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.section-header p{
+    color:#777;
+    font-size:18px;
+}
+
+/*==========================
+        SERVICES
+===========================*/
+
+.services{
+    padding:100px 0;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:white;
+    padding:40px 30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.service-card:hover{
+    transform:translateY(-12px);
+}
+
+.service-card img{
+    width:80px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.service-card h3{
+    color:#ff6b00;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#666;
+    line-height:1.7;
+}
+/*==================================
+        WHY CHOOSE US
+==================================*/
+
+.why-us{
+    padding:100px 0;
+    background:#f5f7fa;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(450px,1fr));
+    align-items:center;
+    gap:60px;
+}
+
+.why-text h2{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.why-text p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.features{
+    display:grid;
+    gap:20px;
+}
+
+.feature{
+    background:white;
+    padding:20px;
+    border-left:5px solid #ff6b00;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.feature h4{
+    color:#ff6b00;
+    margin-bottom:8px;
+}
+
+.feature p{
+    margin:0;
+}
+
+.why-image img{
+    border-radius:20px;
+}
+
+/*==================================
+            STATISTICS
+==================================*/
+
+.stats{
+    background:#ff6b00;
+    color:white;
+    padding:90px 0;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.stat-box{
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    font-size:18px;
+}
+
+/*==================================
+          TESTIMONIALS
+==================================*/
+
+.testimonials{
+    padding:100px 0;
+    background:white;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.testimonial-card{
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+}
+
+.testimonial-card img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:20px;
+    object-fit:cover;
+}
+
+.testimonial-card h3{
+    color:#ff6b00;
+    margin-bottom:8px;
+}
+
+.testimonial-card span{
+    color:#888;
+    display:block;
+    margin-bottom:20px;
+}
+
+.testimonial-card p{
+    line-height:1.8;
+    color:#555;
+}
+
+/*==================================
+            CTA
+==================================*/
+
+.cta{
+    background:linear-gradient(135deg,#ff6b00,#ff8f1f);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.cta h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.cta .btn{
+    background:white;
+    color:#ff6b00;
+}
+
+.cta .btn:hover{
+    background:#222;
+    color:white;
+}
+
+/*==================================
+            FOOTER
+==================================*/
+
+.footer{
+    background:#111;
+    color:#ddd;
+    padding-top:70px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:50px;
+    padding-bottom:50px;
+}
+
+.footer h3{
+    color:white;
+    margin-bottom:20px;
+}
+
+.footer p{
+    color:#bbb;
+    line-height:1.8;
+}
+
+.footer ul li{
+    margin-bottom:12px;
+}
+
+.footer ul li a{
+    color:#bbb;
+    transition:.3s;
+}
+
+.footer ul li a:hover{
+    color:#ff6b00;
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.08);
+    text-align:center;
+    padding:25px 0;
+    color:#999;
+}
+
+/*==================================
+        RESPONSIVE DESIGN
+==================================*/
+
+@media(max-width:992px){
+
+    .header .container{
+        flex-direction:column;
+        height:auto;
+        padding:20px 0;
+    }
+
+    .navbar{
+        margin:20px 0;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .why-container{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+        padding:120px 20px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .primary-btn,
+    .secondary-btn{
+        width:220px;
+        text-align:center;
+    }
+
+    .section-header h2{
+        font-size:32px;
+    }
+
+    .cta h2{
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .logo h2{
+        font-size:26px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .service-card,
+    .testimonial-card{
+        padding:25px;
+    }
+
+}
